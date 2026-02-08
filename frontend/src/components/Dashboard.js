@@ -14,9 +14,7 @@ const Dashboard = () => {
   const [selectedDate, setSelectedDate] = useState(new Date().toISOString().split('T')[0]);
 
   useEffect(() => {
-    fetchStats();
-  }, [selectedDate]);
-
+  // Define it inside
   const fetchStats = async () => {
     try {
       setLoading(true);
@@ -30,6 +28,10 @@ const Dashboard = () => {
       setLoading(false);
     }
   };
+
+  fetchStats();
+}, [selectedDate]); // selectedDate is the only dependency now
+
 
   if (loading) {
     return <div className="loading" data-testid="dashboard-loading">Loading dashboard...</div>;
