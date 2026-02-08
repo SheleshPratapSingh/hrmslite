@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+/node_modules/
+/git_modules/
+/jspm_packages/
+
+# Build artifacts
+build/
+dist/
+/out/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS and Editor files
+.DS_Store # macOS
+Thumbs.db # Windows
+.vscode/ # VS Code
+.idea/ # JetBrains IDEs
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Optional caches
+.npm/
+.eslintcache
+.cache/
+.parcel-cache
+.rts2_cache/ # Rollup cache
